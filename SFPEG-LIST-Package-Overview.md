@@ -4,7 +4,7 @@ This package contains a set of LWC components primarily dedicated to the display
 (related records, KPIs, messages, fields...). They are based on some common powerful features required to easily
 customise the end-user experience (context information merge, action framework, apex logic extension).
 
-![List View](/media/sfpegListTable.png)
+![List View](https://github.com/pegros/PEG_LIST/blob/master/media/sfpegListTable.png)
 
 These components were built as contributions/examples for former & ongoing Advisory assignments by 
 [Pierre-Emmanuel Gros](https://github.com/pegros), porting in LWC and optimising (for end-user performances 
@@ -77,34 +77,34 @@ well as some Aura ones. They are summarized hereafter by use case with links to 
 description pages.
 
 All these components rely on various configuration custom metadata also included in the package,
-the detail of which is provided [here](/help/sfpegComponentList.md). They also heavily reuse two
-powerful features:
-* context adaptation via the **[sfpegMergeUtl](/help/sfpegMergeUtl.md)** utility component
-* global/row level action capabilities via the **[sfpegActionBarCmp](/help/sfpegActionBarCmp.md)**
+the detail of which is provided [here](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegComponentList.md).
+They also heavily reuse two powerful features:
+* context adaptation via the **[sfpegMergeUtl](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegMergeUtl.md)** utility component
+* global/row level action capabilities via the **[sfpegActionBarCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionBarCmp.md)**
 component.
 
 ### App Builder Components 
 
 A main set of LWC components is available for use in Lightning App Builder:
-* **[sfpegListCmp](/help/sfpegListCmp.md)** displays a contextualised and actionable list of records in 3 main formats (data table, data tree or tile list), data being retrieved via SOQL, Apex...
-* **[sfpegMessageListCmp](/help/sfpegMessageListCmp.md)** displays a conditional, contextualised and actionable list
+* **[sfpegListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegListCmp.md)** displays a contextualised and actionable list of records in 3 main formats (data table, data tree or tile list), data being retrieved via SOQL, Apex...
+* **[sfpegMessageListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegMessageListCmp.md)** displays a conditional, contextualised and actionable list
 of end-user messages with customisable styles.
-* **[sfpegKpiListCmp](/help/sfpegKpiListCmp.md)** displays an actionable list of KPI field values in a structured and
+* **[sfpegKpiListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegKpiListCmp.md)** displays an actionable list of KPI field values in a structured and
 graphical way.
-* **[sfpegProfileCmp](/help/sfpegProfileCmp.md)** displays an actionable graphical summary of a record, with various
+* **[sfpegProfileCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegProfileCmp.md)** displays an actionable graphical summary of a record, with various
 lists of fields
-* **[sfpegCardCmp](/help/sfpegCardCmp.md)** displays a structured card, with a custom
+* **[sfpegCardCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegCardCmp.md)** displays a structured card, with a custom
 set of fields / sections fetched/displayed via LDS (including edit capability), for the current or related
 (i.e. via lookups) record.
-* **[sfpegCardListCmp](/help/sfpegCardListCmp.md)** enables to fetch a list of records
+* **[sfpegCardListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegCardListCmp.md)** enables to fetch a list of records
 (via a SOQL, Apex... query) and display a **[sfpegCardCmp](/help/sfpegCardCmp.md)** for each one.
-* **[sfpegRecordDisplayCmp](/help/sfpegRecordDisplayCmp.md)** displays data abouyt the current record
+* **[sfpegRecordDisplayCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegRecordDisplayCmp.md)** displays data abouyt the current record
 in a structured way (headline section + sub-tabs), data being fetched either via LDS or SOQL
 (e.g. for Kbnowledge articles).
-* **[sfpegActionBarCmp](/help/sfpegActionBarCmp.md)** displays an button/menu bar component enabling to
+* **[sfpegActionBarCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionBarCmp.md)** displays an button/menu bar component enabling to
 trigger a wide variety of  actions, integrated within the previous list components but also available
 for standalone use in Lightning pages.
-* **[sfpegActionTriggerCmp](/help/sfpegActionTriggerCmp.md)** has no actual display but enables 
+* **[sfpegActionTriggerCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionTriggerCmp.md)** has no actual display but enables 
 to trigger a specific action automatically upon instantiation (e.g. leveraging conditional
 display, it enables to enforce the user to execute a certain operation, such as opening an Edit popup,
 when opening the page). 
@@ -113,12 +113,12 @@ when opening the page).
 ### Utility Bar Components 
 
 Some additional components are available for use in the Lightning Utility bar 
-* **[sfpegActionHandlerCmp](/help/sfpegActionHandlerCmp.md)** (LWC) is primarily the same as the
-**[sfpegActionBarCmp](/help/sfpegActionBarCmp.md)** but displays a menu vertically from the utility bar
+* **[sfpegActionHandlerCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionHandlerCmp.md)** (LWC) is primarily the same as the
+**[sfpegActionBarCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionBarCmp.md)** but displays a menu vertically from the utility bar
 and handles messages triggered by other components to execute actions from the utility bar instead of
 within tab (e.g. to enforce the console configuration when opening a page).
-* **[sfpegActionUtilityCmp](/help/sfpegActionUtilityCmp.md)** (Aura) is an Aura wrapper of
-**[sfpegActionHandlerCmp](/help/sfpegActionHandlerCmp.md)** to handle a few additional actions & utility
+* **[sfpegActionUtilityCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionUtilityCmp.md)** (Aura) is an Aura wrapper of
+**[sfpegActionHandlerCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionHandlerCmp.md)** to handle a few additional actions & utility
 bar specific behaviours currently not possible from LWC: automatic closing of the utility menu upon action
 trigger, console tab operations (close all tabs, close tab and open another one...),
 custom/flow popup open... (_Note_: this component may be used in Community page footer as well)
@@ -126,8 +126,8 @@ custom/flow popup open... (_Note_: this component may be used in Community page 
 ### Addressable Aura Components
 
 There is a single Aura Addressable component available for use in navigation actions:
-* **[sfpegListViewCmp](/help/sfpegListViewCmp.md)** enables to display the LWC
-**[sfpegListCmp](/help/sfpegListCmp.md)** component in a dedicated page (similarly to 
+* **[sfpegListViewCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegListViewCmp.md)** enables to display the LWC
+**[sfpegListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegListCmp.md)** component in a dedicated page (similarly to 
 the list opened via the _see all_ action on standard related lists).
 
 
@@ -144,12 +144,12 @@ queries & actions to be used in the components), often containing complex JSON c
 Such an approach enables to easily reuse the same detailed configuration in multiple Lightning page layouts and
 enables a more efficient local configuration caching (for better performances).
 
-The following example illustrate the configuration of the **[sfpegListCmp](/help/sfpegListCmp.md)** component
+The following example illustrate the configuration of the **[sfpegListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegListCmp.md)** component
 in the App Builder, referencing 2 custom metadata records (orange zones) respectively for the data
 fetch/display configuration and for the header actions.
 
 <p align="center" >
-<img src="/media/sfpegListConfiguration.png" alt="App Builder Config" title="List App Builder Configuration Example" />
+<img src="https://github.com/pegros/PEG_LIST/blob/master/media/sfpegListConfiguration.png" alt="App Builder Config" title="List App Builder Configuration Example" />
 </p>
 
 ***Beware** to add yourself (and all users accessing the components) the proper `sfpegListUsage` permission set
@@ -159,7 +159,7 @@ in order to access all the underlying Apex controller classes.
 ### Configuration Contextualisation
 
 In the main property of most metadata records, context ***merge tokens*** may be used to dynamically set some values
-based on the applicable record(s) and user. See the **[sfpegMergeUtl](/help/sfpegMergeUtl.md)** for more details
+based on the applicable record(s) and user. See the **[sfpegMergeUtl](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegMergeUtl.md)** for more details
 about the applicable syntax and all the possible tokens.
 
 
@@ -208,7 +208,7 @@ However, in order to be able to leverage some interesting APIs or components not
 (dynamic component instantiation via `$A.createComponent()`), some logic still had to be implemented
 in the legacy Aura technology for various action types.
 
-All this custom Aura logic has been centralised in the **[sfpegActionUtilityCmp](/help/sfpegActionUtilityCmp.md)**
+All this custom Aura logic has been centralised in the **[sfpegActionUtilityCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegActionUtilityCmp.md)**
 component and its supporting **sfpegFlowDsp** component.
 
 
@@ -246,8 +246,8 @@ has been leveraged to support bi-directional communication between components in
 This mechanism relies on a set of _message channels_ for inbound / outbound communication with the package components.
 
 This mechanism is also used internally to communicate from a tab component to the utility
-**[sfpegActionHandlerCmp](/help/sfpegListCmp.md)** component via _utility_ actions and
-may be used e.g. to propagate _refresh_ requests to multiple **[sfpegListCmp](/help/sfpegListCmp.md)** 
+**[sfpegActionHandlerCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegListCmp.md)** component via _utility_ actions and
+may be used e.g. to propagate _refresh_ requests to multiple **[sfpegListCmp](https://github.com/pegros/PEG_LIST/blob/master/help/sfpegListCmp.md)** 
 components in a tab after an update action via _notify_ actions.
 
 
@@ -267,7 +267,7 @@ This applies to the following features:
 For component usage in Communities (Experience Cloud), 2 additional properties are displayed at the bottom
 of the component configuration panel in the Experience Builder:
 * `recordId` to feed the ID of the current record (via the default `{!recordId}` value)
-* `objectApiName` to feed the Object API Name of th current record (via the default `{!objectApiName}` value)
+* `objectApiName` to feed the Object API Name of the current record (via the default `{!objectApiName}` value)
 
 _Note_: The `{!objectApiName}` value seems to be sometimes not valued when initializing the components. In order 
 to mitigate such issues, and if possible, a fixed test value (e.g. `Account`)is then preferrable.
